@@ -4,7 +4,7 @@
   <p>I build practical services that bring AI and automation into real operational workflows.</p>
   <p>
     <a href="https://github.com/mwoodward-rh/request-pre-processing-playground">
-      <img src="https://img.shields.io/badge/Featured%20project-Request%20Intelligence%20Lab-167D8D?style=flat-square" alt="Explore Request Intelligence Lab">
+      <img src="https://img.shields.io/badge/Featured%20project-OneReach%20CLI%20-167D8D?style=flat-square" alt="Explore OneReach services CLI">
     </a>
   </p>
 </div>
@@ -19,6 +19,8 @@
       <p>Pre-request processing with fast structured decisions and source-grounded extraction.</p>
       <h3><a href="https://github.com/reyesholdingslab/onereach-cli">OneReach CLI</a></h3>
       <p>Command-line tooling for working with OneReach platform services.</p>
+      <h3><a href="https://github.com/reyesholdingslab/RHAI-OneReach-Studio">Local OneReach Studio</a></h3>
+      <p>Local OneReach studio to provide a local workspace for OneReach platform services.</p>
       <h3>Advanced Document Processing</h3>
       <p>A Docling-powered service for processing complex documents.</p>
     </td>
